@@ -115,10 +115,12 @@
       changing = false;
     }
   }
-  names.forEach((row, i) => row.addEventListener('click',event => {
+  names.forEach(row => row.addEventListener('click',event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button || motionOff) return;
+    const sheet = document.getElementById(row.hash.slice(1));
+    if (!sheet) return;
     event.preventDefault();
-    if (!changing) transition(row,sections[i]);
+    if (!changing) transition(row,sheet);
   }));
 
   // Restore the animated index after using the signature or the back link.

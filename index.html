@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Arunav Ghosh — Data science &amp; machine learning</title>
-  <meta name="description" content="Projects by Arunav Ghosh, data scientist and machine learning engineer in India. Explore coding agents, natural language processing and computer vision.">
+  <title>Arunav Ghosh · IIT Madras ’26 · Coding, open source &amp; startups</title>
+  <meta name="description" content="Arunav Ghosh, IIT Madras ’26. Explore my open-source contributions to DuckDB, PyIceberg, statsmodels and dlt, plus internship projects in machine learning.">
   <meta name="theme-color" content="#0f0f0f">
   <link rel="icon" href="assets/icon.svg">
   <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -15,12 +15,18 @@
   <script src="sculpture.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#about">Skip to about</a>
+  <a class="skip" href="#open-source">Skip to open source</a>
   <a class="signature" href="#top" aria-label="Back to project index">allynav.</a>
   <button class="menu-button" aria-label="Open menu" aria-haspopup="dialog" aria-controls="menu" hidden><i></i><i></i></button>
   <dialog id="menu" aria-label="Site navigation">
     <button class="close" aria-label="Close menu" autofocus>×</button>
-    <nav><a href="#top">projects</a><a href="#about">about</a><a href="#contact">contact</a></nav>
+    <nav>
+      <a href="#top">projects</a>
+      <a href="#open-source">open source</a>
+      <a href="#internships">internships</a>
+      <a href="#about">about</a>
+      <a href="#contact">contact</a>
+    </nav>
     <div class="social"><a href="https://github.com/AllyNav">github</a><a href="https://www.linkedin.com/in/connecttoarunav/">linkedin</a></div>
   </dialog>
   <main>
@@ -28,7 +34,12 @@
       <header>
         <button id="replay" type="button" hidden>Replay intro <span aria-hidden="true">↻</span></button>
         <a class="brand" href="#about">allynav.</a>
-        <h1>The engineering portfolio of <a href="#about">Arunav Ghosh.</a></h1>
+        <h1><a href="#about">Arunav Ghosh.</a></h1>
+        <p class="intro">IIT Madras ’26 · Coding, open source &amp; startups</p>
+        <nav class="profile-links" aria-label="Featured experience">
+          <a href="#open-source">Open source <span aria-hidden="true">↘</span></a>
+          <a href="#internships">Internships <span aria-hidden="true">↘</span></a>
+        </nav>
       </header>
       <nav id="index" aria-label="Selected projects"></nav>
       <noscript>Enable JavaScript for the project index, or <a href="https://github.com/AllyNav">explore my projects on GitHub</a>.</noscript>
@@ -39,23 +50,94 @@
         <div class="social"><a href="https://github.com/AllyNav">github</a><a href="https://www.linkedin.com/in/connecttoarunav/">linkedin</a></div>
       </nav>
     </section>
+    <section id="open-source" class="sheet profile-section" tabindex="-1" aria-labelledby="open-source-heading">
+      <h2 id="open-source-heading">Open <em>source.</em></h2>
+      <p class="section-intro">Selected merged pull requests in databases, data engineering, and statistics.</p>
+      <ul class="profile-list contributions">
+        <li>
+          <a href="https://github.com/duckdb/duckdb/pull/30242">
+            <h3>DuckDB</h3>
+            <p>Fixed a query rewrite that could produce incorrect row numbers when a scan used filtering or sampling.</p>
+            <span class="entry-meta">PR #30242 <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/duckdb/duckdb/pull/30239">
+            <h3>DuckDB</h3>
+            <p>Fixed how partial aggregation combined products so it wouldn’t count factors twice.</p>
+            <span class="entry-meta">PR #30239 <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/apache/iceberg-python/pull/4607">
+            <h3>PyIceberg</h3>
+            <p>Used binary search to evaluate <code>IN</code> filters against file and manifest statistics.</p>
+            <span class="entry-meta">PR #4607 <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/statsmodels/statsmodels/pull/12145">
+            <h3>statsmodels</h3>
+            <p>Fixed a variance estimate in the Paule–Mandel method when the starting value was too high.</p>
+            <span class="entry-meta">PR #12145 <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/dlt-hub/dlt/pull/4738">
+            <h3>dlt</h3>
+            <p>Corrected context manager type annotations to accept <code>None</code> when no exception was raised.</p>
+            <span class="entry-meta">PR #4738 <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+      </ul>
+      <a class="section-link" href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AAllyNav+-user%3AAllyNav+is%3Apublic&amp;type=pullrequests">More merged contributions on GitHub <span aria-hidden="true">↗</span></a>
+    </section>
+    <section id="internships" class="sheet profile-section" tabindex="-1" aria-labelledby="internships-heading">
+      <h2 id="internships-heading">Internships.</h2>
+      <ul class="profile-list placements">
+        <li>
+          <div><h3>Sudha Gopalakrishnan Brain Centre</h3><p class="entry-role">Machine Learning Intern</p></div>
+          <p>Preprocessed medical data for machine learning.</p>
+          <p class="entry-meta">Jun 2025</p>
+        </li>
+        <li>
+          <div><h3>IIT Ropar</h3><p class="entry-role">LLM Intern</p></div>
+          <div><p>Worked on language models for evaluating student answers and explored incentives for peer assessment.</p><a class="section-link" href="#peer-review">Peer Review case study <span aria-hidden="true">↘</span></a></div>
+          <p class="entry-meta">Nov 2024 – Feb 2025</p>
+        </li>
+        <li>
+          <div><h3>Yal.AI</h3><p class="entry-role">AI Intern</p></div>
+          <div><p>Fine-tuned BERT-family models for spam detection and compared their precision and recall.</p><a class="section-link" href="#spam-filter">Spam Filter case study <span aria-hidden="true">↘</span></a></div>
+          <p class="entry-meta">Jul – Nov 2024</p>
+        </li>
+        <li>
+          <div><h3>IIT Gandhinagar</h3><p class="entry-role">Research Intern</p></div>
+          <p class="entry-meta">Jun – Nov 2024</p>
+        </li>
+        <li>
+          <div><h3>Lambda Vision</h3><p class="entry-role">Machine Learning Intern</p></div>
+          <p>Used optical character recognition and image features in a prediction model for games.</p>
+          <p class="entry-meta">Sep 2023 – Jan 2024</p>
+        </li>
+        <li>
+          <div><h3>MoreTasks</h3><p class="entry-role">Machine Learning Intern</p></div>
+          <p>Worked on regression models for a financial AI project.</p>
+          <p class="entry-meta">Jun – Nov 2023</p>
+        </li>
+      </ul>
+    </section>
     <div id="work"></div>
     <section id="about" class="sheet" tabindex="-1">
-      <h2>I’m <em>Arunav Ghosh,</em> a data scientist at Syngenta Group in Pune, India.</h2>
+      <h2>I’m <em>Arunav Ghosh,</em> from IIT Madras.</h2>
       <div class="about-copy">
-        <p>I like taking a model out of a notebook and putting it somewhere people can use it. My work spans language, computer vision and the tools developers use to build software.</p>
-        <p>I earned my bachelor’s degree at IIT Madras, where I led the Google Student Developer Club and served as secretary of the Ramanujan Society of Research.</p>
+        <p>I’m interested in early-stage startups and what it takes to turn an idea into software people use. I like working on developer tools and taking machine learning models from a notebook to a working product.</p>
+        <p>At IIT Madras, I led the Google Student Developer Club and served as secretary of the Ramanujan Society of Research. As a teaching assistant at IIT Ropar, I taught and mentored more than 500 students.</p>
       </div>
       <details>
-        <summary>Experience</summary>
+        <summary>Other experience</summary>
         <dl>
           <div><dt>Syngenta Group</dt><dd>Data Scientist</dd><dd>2026 – present</dd></div>
-          <div><dt>IIT Ropar</dt><dd>Teaching Assistant, LLM Intern</dd><dd>2024 – 2026</dd></div>
-          <div><dt>Sudha Gopalakrishnan Brain Centre</dt><dd>Machine Learning Intern</dd><dd>2025</dd></div>
-          <div><dt>Yal.AI</dt><dd>AI Intern</dd><dd>2024</dd></div>
-          <div><dt>IIT Gandhinagar</dt><dd>Research Intern</dd><dd>2024</dd></div>
-          <div><dt>Lambda Vision</dt><dd>Machine Learning Intern</dd><dd>2023 – 2024</dd></div>
-          <div><dt>MoreTasks</dt><dd>Machine Learning Intern</dd><dd>2023</dd></div>
+          <div><dt>IIT Ropar</dt><dd>Teaching Assistant</dd><dd>2025 – 2026</dd></div>
           <div><dt>educaptain</dt><dd>Business Analyst, Developer</dd><dd>2022</dd></div>
         </dl>
       </details>

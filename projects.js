@@ -33,14 +33,14 @@ window.projects = [
     link: "https://github.com/AllyNav/tds-project_2"
   },
   {
-    id: "peer-review", category: "Education", title: "Peer Review", color: "#c3b6ef", ink: "#241836", accent: "#5227af",
+    id: "peer-review", category: "IIT Ropar internship", title: "Peer Review", color: "#c3b6ef", ink: "#241836", accent: "#5227af",
     lead: "At IIT Ropar, I worked on", focus: "peer review", tail: "with language models.",
     story: "Two students can reach the same answer using very different reasoning. As an LLM intern, I worked on models to evaluate student answers and explored incentives for taking part in peer assessment.",
     detail: "I also taught more than 500 students as a teaching assistant at IIT Ropar. My classes covered the mathematics behind generative AI, computer vision and model deployment.",
     layout: "review"
   },
   {
-    id: "spam-filter", category: "Language models", title: "Spam Filter", color: "#f75b36", ink: "#211713", accent: "#fff5e4",
+    id: "spam-filter", category: "Yal.AI internship", title: "Spam Filter", color: "#f75b36", ink: "#211713", accent: "#fff5e4",
     lead: "At Yal.AI, I trained a", focus: "spam filter", tail: "to read messages in context.",
     story: "I fine-tuned BERT, DistilBERT and RoBERTa for spam detection. I also experimented with word embeddings, short word sequences and TF-IDF features.",
     detail: "Missing spam and hiding a real message are different mistakes. I tracked precision and recall alongside F1 while tuning the models and testing ensembles.",
