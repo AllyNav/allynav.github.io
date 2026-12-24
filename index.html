@@ -51,78 +51,118 @@
       </nav>
     </section>
     <section id="open-source" class="sheet profile-section" tabindex="-1" aria-labelledby="open-source-heading">
-      <h2 id="open-source-heading">Open <em>source.</em></h2>
-      <p class="section-intro">Selected merged pull requests in databases, data engineering, and statistics.</p>
-      <ul class="profile-list contributions">
+      <div class="profile-heading">
+        <h2 id="open-source-heading">Open <em>source.</em></h2>
+        <p class="section-intro">Selected merged pull requests in databases, data engineering, and statistics.</p>
+      </div>
+      <div class="contribution-layout">
+        <article class="featured-repo" aria-labelledby="duckdb-heading">
+          <div class="repo-heading">
+            <div class="merge-branches" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="entry-meta">Query optimizer</p>
+            <h3 id="duckdb-heading">DuckDB</h3>
+          </div>
+          <ul class="profile-list contributions" role="list">
+            <li>
+              <a href="https://github.com/duckdb/duckdb/pull/30242">
+                <div>
+                  <h4>Correct row numbering</h4>
+                  <p>Fixed a query rewrite that could produce incorrect row numbers when a scan used filtering or sampling.</p>
+                </div>
+                <span class="entry-meta">#30242 <span aria-hidden="true">↗</span></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/duckdb/duckdb/pull/30239">
+                <div>
+                  <h4>Accurate product aggregation</h4>
+                  <p>Fixed how partial aggregation combined products so it wouldn’t count factors twice.</p>
+                </div>
+                <span class="entry-meta">#30239 <span aria-hidden="true">↗</span></span>
+              </a>
+            </li>
+          </ul>
+        </article>
+        <ul class="profile-list contributions other-contributions" role="list">
+          <li>
+            <a href="https://github.com/apache/iceberg-python/pull/4607">
+              <div><h3>PyIceberg</h3><p>Used binary search to evaluate <code>IN</code> filters against file and manifest statistics.</p></div>
+              <span class="entry-meta">#4607 <span aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/statsmodels/statsmodels/pull/12145">
+              <div><h3>statsmodels</h3><p>Fixed a variance estimate in the Paule–Mandel method when the starting value was too high.</p></div>
+              <span class="entry-meta">#12145 <span aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/dlt-hub/dlt/pull/4738">
+              <div><h3>dlt</h3><p>Corrected context manager type annotations to accept <code>None</code> when no exception was raised.</p></div>
+              <span class="entry-meta">#4738 <span aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <a class="section-link" href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AAllyNav+-user%3AAllyNav+is%3Apublic&amp;type=pullrequests">See all merged PRs on GitHub <span aria-hidden="true">↗</span></a>
+    </section>
+    <section id="internships" class="sheet profile-section" tabindex="-1" aria-labelledby="internships-heading">
+      <div class="profile-heading">
+        <h2 id="internships-heading">Internships.</h2>
+        <p class="section-intro">Applied machine learning in research labs and product teams.</p>
+      </div>
+      <ul class="profile-list internship-features" role="list">
         <li>
-          <a href="https://github.com/duckdb/duckdb/pull/30242">
-            <h3>DuckDB</h3>
-            <p>Fixed a query rewrite that could produce incorrect row numbers when a scan used filtering or sampling.</p>
-            <span class="entry-meta">PR #30242 <span aria-hidden="true">↗</span></span>
+          <a class="internship-feature internship-ropar" href="#peer-review" aria-labelledby="ropar-name ropar-case">
+            <div class="internship-art" aria-hidden="true">
+              <div class="internship-notebook">
+                <span>1 + 2 + … + 100</span>
+                <span>50 × (1 + 100)</span>
+                <strong>5,050</strong>
+              </div>
+            </div>
+            <div class="internship-info">
+              <div class="internship-meta"><p>LLM Intern</p><p class="entry-meta">Nov 2024 – Feb 2025</p></div>
+              <h3 id="ropar-name">IIT Ropar</h3>
+              <p>Worked on language models for evaluating student answers and explored incentives for peer assessment.</p>
+              <span class="case-study-link" id="ropar-case">Peer Review case study <span aria-hidden="true">↘</span></span>
+            </div>
           </a>
         </li>
         <li>
-          <a href="https://github.com/duckdb/duckdb/pull/30239">
-            <h3>DuckDB</h3>
-            <p>Fixed how partial aggregation combined products so it wouldn’t count factors twice.</p>
-            <span class="entry-meta">PR #30239 <span aria-hidden="true">↗</span></span>
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/apache/iceberg-python/pull/4607">
-            <h3>PyIceberg</h3>
-            <p>Used binary search to evaluate <code>IN</code> filters against file and manifest statistics.</p>
-            <span class="entry-meta">PR #4607 <span aria-hidden="true">↗</span></span>
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/statsmodels/statsmodels/pull/12145">
-            <h3>statsmodels</h3>
-            <p>Fixed a variance estimate in the Paule–Mandel method when the starting value was too high.</p>
-            <span class="entry-meta">PR #12145 <span aria-hidden="true">↗</span></span>
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/dlt-hub/dlt/pull/4738">
-            <h3>dlt</h3>
-            <p>Corrected context manager type annotations to accept <code>None</code> when no exception was raised.</p>
-            <span class="entry-meta">PR #4738 <span aria-hidden="true">↗</span></span>
+          <a class="internship-feature internship-yal" href="#spam-filter" aria-labelledby="yal-name yal-case">
+            <div class="internship-art" aria-hidden="true">
+              <img src="assets/mail.webp" width="1600" height="1180" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="internship-info">
+              <div class="internship-meta"><p>AI Intern</p><p class="entry-meta">Jul – Nov 2024</p></div>
+              <h3 id="yal-name">Yal.AI</h3>
+              <p>Fine-tuned BERT-family models for spam detection and compared their precision and recall.</p>
+              <span class="case-study-link" id="yal-case">Spam Filter case study <span aria-hidden="true">↘</span></span>
+            </div>
           </a>
         </li>
       </ul>
-      <a class="section-link" href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AAllyNav+-user%3AAllyNav+is%3Apublic&amp;type=pullrequests">More merged contributions on GitHub <span aria-hidden="true">↗</span></a>
-    </section>
-    <section id="internships" class="sheet profile-section" tabindex="-1" aria-labelledby="internships-heading">
-      <h2 id="internships-heading">Internships.</h2>
-      <ul class="profile-list placements">
+      <h3 class="timeline-heading">More internships</h3>
+      <ul class="profile-list placements" role="list">
         <li>
-          <div><h3>Sudha Gopalakrishnan Brain Centre</h3><p class="entry-role">Machine Learning Intern</p></div>
-          <p>Preprocessed medical data for machine learning.</p>
           <p class="entry-meta">Jun 2025</p>
+          <div><h4>Sudha Gopalakrishnan Brain Centre</h4><p class="entry-role">Machine Learning Intern</p></div>
+          <p class="placement-description">Preprocessed medical data for machine learning.</p>
         </li>
         <li>
-          <div><h3>IIT Ropar</h3><p class="entry-role">LLM Intern</p></div>
-          <div><p>Worked on language models for evaluating student answers and explored incentives for peer assessment.</p><a class="section-link" href="#peer-review">Peer Review case study <span aria-hidden="true">↘</span></a></div>
-          <p class="entry-meta">Nov 2024 – Feb 2025</p>
-        </li>
-        <li>
-          <div><h3>Yal.AI</h3><p class="entry-role">AI Intern</p></div>
-          <div><p>Fine-tuned BERT-family models for spam detection and compared their precision and recall.</p><a class="section-link" href="#spam-filter">Spam Filter case study <span aria-hidden="true">↘</span></a></div>
-          <p class="entry-meta">Jul – Nov 2024</p>
-        </li>
-        <li>
-          <div><h3>IIT Gandhinagar</h3><p class="entry-role">Research Intern</p></div>
           <p class="entry-meta">Jun – Nov 2024</p>
+          <div><h4>IIT Gandhinagar</h4><p class="entry-role">Research Intern</p></div>
         </li>
         <li>
-          <div><h3>Lambda Vision</h3><p class="entry-role">Machine Learning Intern</p></div>
-          <p>Used optical character recognition and image features in a prediction model for games.</p>
           <p class="entry-meta">Sep 2023 – Jan 2024</p>
+          <div><h4>Lambda Vision</h4><p class="entry-role">Machine Learning Intern</p></div>
+          <p class="placement-description">Used optical character recognition and image features in a prediction model for games.</p>
         </li>
         <li>
-          <div><h3>MoreTasks</h3><p class="entry-role">Machine Learning Intern</p></div>
-          <p>Worked on regression models for a financial AI project.</p>
           <p class="entry-meta">Jun – Nov 2023</p>
+          <div><h4>MoreTasks</h4><p class="entry-role">Machine Learning Intern</p></div>
+          <p class="placement-description">Worked on regression models for a financial AI project.</p>
         </li>
       </ul>
     </section>

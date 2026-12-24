@@ -41,7 +41,9 @@
     }
     split(heading);
   }
-  const blocks = document.querySelectorAll('.sheet h2, .copy, .art, .feature, .about-copy, footer');
+  const blocks = document.querySelectorAll(
+    '.sheet h2, .copy, .art, .feature, .about-copy, .featured-repo, .internship-feature, footer'
+  );
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
       entry.target.classList.toggle('onstage',entry.isIntersecting);
